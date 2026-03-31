@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccuWeather Style App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header>
+            <h1>🌤 Weather App</h1>
+            <div class="search-box">
+                <input type="text" id="inputBox" placeholder="Search city...">
+                <button onclick="searchWeather()">Search</button>
+            </div>
+        </header>
+
+        <!-- Weather Info -->
+        <div class="weather-card">
+            <h2 id="cityName">City</h2>
+            <img id="icon" src="" alt="">
+            <h1 id="temp">--°C</h1>
+            <p id="description">--</p>
+        </div>
+
+        <!-- Details -->
+        <div class="details">
+
+            <div class="card">
+                <p>Feels Like</p>
+                <h3 id="feels_like">--</h3>
+            </div>
+
+            <div class="card">
+                <p>Humidity</p>
+                <h3 id="humidity">--</h3>
+            </div>
+
+            <div class="card">
+                <p>Wind</p>
+                <h3 id="wind_speed">--</h3>
+            </div>
+
+            <div class="card">
+                <p>Cloud</p>
+                <h3 id="cloud_pct">--</h3>
+            </div>
+
+            <div class="card">
+                <p>Sunrise</p>
+                <h3 id="sunrise">--</h3>
+            </div>
+
+            <div class="card">
+                <p>Sunset</p>
+                <h3 id="sunset">--</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
